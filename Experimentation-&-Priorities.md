@@ -13,9 +13,9 @@ Apart from security, marketing, and sales, we will partner up with professional 
 
 **OUR PRIORITIES**
 
-The most important experiments are currently partnerships with cybersecurity companies and PSI Repair Services to ensure safety and repairability of devices. Without this partnership with these companies, it will be hard for a small company like ours to provide such large services such as monitoring and repairability. After that we can continue working on marketing, sales and customer relations and our ROS open software.
+The most important experiments are currently partnerships with cybersecurity companies and PSI Repair Services to ensure safety and repairability of devices. Without this partnership with these companies, it will be hard for a small company like ours to provide such large services such as monitoring and reparability. After that we can continue working on marketing, sales and customer relations and our ROS open software.
 
 
-
+[Home](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki)
 
 
