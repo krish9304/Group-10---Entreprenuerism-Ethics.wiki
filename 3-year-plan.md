@@ -5,3 +5,5 @@
 * Set up a robot repair department that will serve requests for repair of damaged/malfunctioned robots.
 * Build up a marketing team and create a website. 
 * Create a social media presence and market our product.
+
+[Home](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki)
