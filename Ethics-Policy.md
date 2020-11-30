@@ -32,7 +32,7 @@ Along with these, we have our own personal rules. There are times we will not us
 
 
 
-
+[Home](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki)
 
 
 
