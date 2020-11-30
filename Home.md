@@ -1,6 +1,6 @@
 ### Group 10 - Entrepreneur and Ethics project. 
 
-ITEM 1 - [Our Business ](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/Name) - 
+Item 1 - [Our Business ](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/Name) - 
           [Long Term Vision Statement](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/Long-Term-Vision-Statement)-
           [External Opportunities](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/External-Opportunities) - 
           [Our Team](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/Our-Team)- 
