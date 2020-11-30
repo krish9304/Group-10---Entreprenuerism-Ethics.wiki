@@ -20,7 +20,7 @@ As a company, we are open, honest, and hard-working. Creating new technology to 
 
 
 
-
+[Home](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki)
 
 
 
