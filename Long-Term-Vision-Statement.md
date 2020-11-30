@@ -6,3 +6,4 @@
 * What engages our passion?
 * We are passionate about AI in general. There is untapped potential that can be utilized extensively. This technology can be used in various different fields. 
 
+[Home](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki)
