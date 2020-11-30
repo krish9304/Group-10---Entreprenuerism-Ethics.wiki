@@ -7,7 +7,7 @@ ITEM 1 - [Our Business ](https://github.com/krish9304/Group-10---Entreprenuerism
           [Startegy](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/3-year-plan) - 
           [Our Slogan](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/Slogan)
           
-Item 2 - 
+Item 2 -  [Cultural Policy](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/Cultural-Policy)
 
 
 Item 3 - Ethics Policy 
