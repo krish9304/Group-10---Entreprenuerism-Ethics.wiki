@@ -1,1 +1,1 @@
-Welcome to the Group-10---Entreprenuerism-Ethics wiki!
+This is a WIKI for Group 10 - Entrepreneur and Ethics project. 
