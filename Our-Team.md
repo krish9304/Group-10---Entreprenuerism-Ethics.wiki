@@ -10,7 +10,7 @@
 
 **Chandler Hui** is a student at Cal State East Bay majoring in Computer Science. Being experienced with a combination of technology, computers, and programming, he is striving to put that to use with the company. He believes there are limitless possibilities and potential to be used within the field, so his goal is to achieve what can be imagined.
 
-
+[Home](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki)
 
 
 
