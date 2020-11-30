@@ -10,7 +10,7 @@ ITEM 1 - [Our Business ](https://github.com/krish9304/Group-10---Entreprenuerism
 Item 2 -  [Cultural Policy](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/Cultural-Policy)
 
 
-Item 3 - Ethics Policy 
+Item 3 -  [Ethics Policy](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki/Ethics-Policy) 
 
 
 Item 4 - Experimentation & Priorities 
