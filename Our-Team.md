@@ -8,7 +8,7 @@
 
 ![](https://user-images.githubusercontent.com/72355172/100553139-e1a64c80-3240-11eb-845b-0d515f1765a1.png)
 
-**Chandler Hui** is a student at Cal State East Bay majoring in Computer Science. Being experienced with a combination of technology, computers, and programming, he is striving to put that to use with the company. He believes there are limitless possibilities and potential to be used within the field, so his goal is to achieve what can be imagined.
+**Chandler Hui** is a student at Cal State East Bay majoring in Computer Science. Being experienced with a combination of technology, computers, and programming, he is striving to put that to use with the company. Utilizing a combination of creativity and understanding of planning possibilities, he helps pave the pathway for the company's future. He believes there are limitless possibilities and potential to be used within the field, so his goal is to achieve what can be imagined.
 
 [Home](https://github.com/krish9304/Group-10---Entreprenuerism-Ethics/wiki)
 
